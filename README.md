@@ -1,0 +1,1 @@
+# localStrorage-forja-manha-finalizado
